@@ -4,6 +4,18 @@
   {
 
         "aage": "21-70",
+        "image_url": "https://raw.githubusercontent.com/vipstatustoyou/images/refs/heads/main/rr.png",
+        "rating": 5,
+        "sum_one": "до 60 000 грн.",
+        "days_info": "",
+        "percent": "0%",
+        "url": "https://track-pdlp.com/h/nqr6b2ceea2f0fc0?subid=sdeeer"
+    },
+
+
+  {
+
+        "aage": "21-70",
         "image_url": "https://raw.githubusercontent.com/alexofyou/images/main/pago.jpg",
         "rating": 5,
         "sum_one": "до 25 000 грн.",
@@ -11,6 +23,8 @@
         "percent": "0%",
         "url": "https://track-pdlp.com/h/mtk6aff1af28621f?subid=sdeeer"
     },
+
+    
  {
 
         "aage": "21-65",
